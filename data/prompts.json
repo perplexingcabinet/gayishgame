@@ -1,0 +1,56 @@
+{
+  "categories": {
+    "pop_culture": [
+      {
+        "id": "pop_1",
+        "question": "Which diva is known as the 'Queen of Pop'?",
+        "answers": ["Madonna", "Beyoncé", "Lady Gaga", "Cher"],
+        "correct_index": 0,
+        "difficulty": "easy"
+      }
+    ],
+    "history": [
+      {
+        "id": "hist_1",
+        "question": "In what year did the Stonewall Riots take place?",
+        "answers": ["1965", "1969", "1973", "1977"],
+        "correct_index": 1,
+        "difficulty": "medium"
+      }
+    ],
+    "stereotypes": [
+      {
+        "id": "stereo_1",
+        "question": "Complete the stereotype: 'All gay men are good at...'",
+        "answers": ["Cooking", "Dancing", "Fashion", "All of the above (none actually)"],
+        "correct_index": 3,
+        "difficulty": "easy",
+        "note": "This question playfully addresses stereotypes"
+      }
+    ],
+    "gayish_podcast": [
+      {
+        "id": "gayish_1",
+        "question": "What is the format of each Gayish podcast episode?",
+        "answers": ["Interview style", "Deep dive into a topic", "Debate format", "Story time"],
+        "correct_index": 1,
+        "difficulty": "easy",
+        "note": "Questions about the actual podcast"
+      }
+    ]
+  },
+  "open_prompts": [
+    {
+      "id": "open_1",
+      "prompt": "Share your favorite gay icon and why",
+      "type": "discussion",
+      "category": "pop_culture"
+    },
+    {
+      "id": "open_2",
+      "prompt": "Act out your best impression of a Broadway star",
+      "type": "performance",
+      "category": "entertainment"
+    }
+  ]
+}
